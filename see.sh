@@ -46,7 +46,6 @@ set number
 set relativenumber
 set syntax=on
 set hidden
-set mouse=a
 set clipboard=unnamedplus
 
 " Formatting & Tabs
@@ -80,4 +79,4 @@ fi
 echo "=========================================="
 echo " Setup complete! Please log out/log back "
 echo " in or source /etc/profile to use 'go'."
-echo "=========================================="
+vlc "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8"
